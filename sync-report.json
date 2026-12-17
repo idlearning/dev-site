@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-17T23:27:43.247Z",
+  "datasets": [
+    {
+      "name": "People",
+      "ok": true,
+      "rows": 50
+    },
+    {
+      "name": "Projects",
+      "ok": true,
+      "rows": 14
+    },
+    {
+      "name": "Publications",
+      "ok": true,
+      "rows": 170
+    },
+    {
+      "name": "News",
+      "ok": true,
+      "rows": 29
+    }
+  ],
+  "warnings": [
+    {
+      "dataset": "People",
+      "message": "입학 학기가 비었거나 읽을 수 없어 재학생 목록 맨 뒤에 표시했습니다: 김성은, 박효성, 최지은, Lingxi Jin, Wang Yue, 송주영, 김은영, 김민선, 김수연, 김민정, 이진희, 이윤경, 박시은, Xu Yi, 김평화, 박지현, 주수정, Zhang Shuyi (Sarah Zhang), 정준이, 문해나, 이보현, Sarah ter Maat, Jamila Saide Rodriguez Ortega. People 탭의 \"입학 학기\" 칸에 2024-1, 2024-2처럼 적어 주세요."
+    }
+  ]
+}

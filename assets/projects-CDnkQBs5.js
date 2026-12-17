@@ -1,0 +1,1 @@
+import{t as e}from"./projects-BTWxS4Ay.js";var t=e;export{t as component};
